@@ -1,0 +1,23 @@
+# Dependencies
+frontend/node_modules/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and test output
+frontend/build/
+frontend/coverage/
+.pytest_cache/
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
